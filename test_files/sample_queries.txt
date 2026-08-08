@@ -1,0 +1,12 @@
+# Sample Test Queries for Study Buddy AI Agent
+
+1. Summarize this PDF.
+2. Extract important topics.
+3. Generate 10 MCQs.
+4. Explain Machine Learning.
+5. Create flashcards.
+6. Evaluate my answer.
+7. Prepare a 7-day revision plan.
+8. Generate a study schedule.
+9. Explain Overfitting like I'm a beginner.
+10. Set difficulty level to Hard for quizzes.

@@ -1,0 +1,73 @@
+======================================================================
+SAMPLE TEST OUTPUTS FOR STUDY BUDDY AI AGENT
+======================================================================
+
+--- Query 1: Summarize this PDF ---
+### Summary (Medium Length)
+The provided notes present a foundational introduction to Machine Learning (ML) and Artificial Intelligence (AI).
+- **Core Paradigms:** Covers Supervised Learning (labeled data), Unsupervised Learning (pattern discovery), and Reinforcement Learning (reward-based trial and error).
+- **Terminology:** Defines key concepts such as Features, Targets, Overfitting, and Underfitting.
+- **Evaluation:** Outlines quantitative metrics including Mean Squared Error (MSE), Accuracy, Precision, and Recall, alongside a standard 5-step ML deployment workflow.
+
+--- Query 2: Extract important topics ---
+### 🎯 Extracted Topics & Key Concepts
+#### 📌 Main Topics:
+- **Machine Learning Paradigms**
+- **Overfitting & Underfitting**
+- **Model Evaluation Metrics**
+
+#### 🔍 Subtopics:
+  * Supervised, Unsupervised & Reinforcement Learning
+  * Precision, Recall & MSE Formulas
+  * Train-Test Split & Deployment Workflow
+
+#### 🏷️ Key Keywords:
+`Supervised Learning`, `Feature`, `Target`, `Overfitting`, `MSE`, `Precision`
+
+#### 📖 Definitions:
+- **Overfitting:** When a model fits training noise and performs poorly on unseen data.
+- **Precision:** True Positives divided by (True Positives + False Positives).
+
+#### 🧮 Important Formulas / Rules:
+- `MSE = (1/n) * sum((y_i - y_hat_i)^2)`
+- `Precision = TP / (TP + FP)`
+
+--- Query 3: Generate 5 MCQs ---
+### 📝 Generated Quiz (Medium Difficulty - 5 Questions)
+**Q1 [Multiple Choice]:** What type of learning relies on labeled training data?
+  - A) Supervised Learning
+  - B) Unsupervised Learning
+  - C) Reinforcement Learning
+  - D) Semi-supervised Learning
+  *Answer:* A) Supervised Learning
+  *Explanation:* Supervised learning explicitly maps input features X to labeled targets y.
+
+--- Query 4: Explain Machine Learning ---
+### 💡 Concept Breakdown: Machine Learning
+**Mode:** Explain Like I'm a Beginner
+Machine Learning is like teaching a computer by showing it lots of examples instead of writing rigid rules. For example, to teach a computer to recognize cats, you show it thousands of cat pictures until it learns the patterns on its own!
+
+--- Query 5: Create flashcards ---
+### 🎴 Flashcards (Medium Level - 5 Cards)
+Card 1:
+❓ **Front:** What is Overfitting?
+💡 **Back:** Overfitting is when a model memorizes training noise and fails to generalize to new data.
+
+--- Query 6: Evaluate my answer ---
+### ✅ Answer Evaluation Results
+- **Score:** 90/100
+- **Status:** Correct
+- **Correct Answer:** Supervised learning uses labeled dataset targets.
+- **Feedback:** Great explanation of input-target mapping!
+
+--- Query 7: Prepare a 7-day revision plan ---
+### 📅 7-Day Revision Plan (2.0 Hours/Day)
+Day 1: Core ML Concepts & Paradigms
+Day 2: Supervised vs Unsupervised Algorithms
+Day 3: Overfitting & Regularization
+Day 4: Performance Metrics (MSE, Precision, Recall)
+Day 5: Practice Problems & Formula Recitation
+Day 6: Past Question Papers
+Day 7: Final Comprehensive Review
+
+======================================================================
