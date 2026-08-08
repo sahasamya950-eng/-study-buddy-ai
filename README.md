@@ -204,6 +204,13 @@ python -m pip install -r requirements.txt
 ```
 Wait until the installation is complete.
 
+> **💡 Note / Manual Installation Fallback:**  
+> If `requirements.txt` is missing or you want to manually install the common dependencies:
+> ```powershell
+> pip install streamlit pandas numpy matplotlib scikit-learn
+> ```
+> *(These are typical for a Streamlit project — adjust if the project lists others such as `langchain`, `google-genai`, `reportlab`, `pdfplumber`).*
+
 ---
 
 ### 6. Create the `.env` File
@@ -304,6 +311,14 @@ Run:
 ```powershell
 python -m streamlit run app.py
 ```
+
+### `Could not open requirements file: [Errno 2] No such file or directory: 'requirements.txt'`
+This happens if you extracted a GitHub ZIP file into a nested folder or your terminal is not in the root project directory:
+* **Option 1 (Navigate to the folder containing the file):** Run `dir` to see the folder contents. If files are inside an inner subfolder, run `cd <subfolder_name>` and try `pip install -r requirements.txt` again.
+* **Option 2 (Direct manual installation):** Install all required project packages directly without needing the file:
+  ```powershell
+  pip install streamlit langchain langchain-community langchain-core langchain-google-genai google-generativeai pypdf pdfplumber reportlab pandas numpy python-dotenv pydantic scikit-learn
+  ```
 
 ---
 
