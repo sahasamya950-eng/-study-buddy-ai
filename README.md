@@ -314,11 +314,24 @@ python -m streamlit run app.py
 
 ### `Could not open requirements file: [Errno 2] No such file or directory: 'requirements.txt'`
 This happens if you extracted a GitHub ZIP file into a nested folder or your terminal is not in the root project directory:
-* **Option 1 (Navigate to the folder containing the file):** Run `dir` to see the folder contents. If files are inside an inner subfolder, run `cd <subfolder_name>` and try `pip install -r requirements.txt` again.
+* **Option 1 (Navigate to the folder containing the file):** Run `dir` to see the folder contents. If files are inside an inner subfolder, run `cd ".\<subfolder_name>"` and try `pip install -r requirements.txt` again.
 * **Option 2 (Direct manual installation):** Install all required project packages directly without needing the file:
   ```powershell
   pip install streamlit langchain langchain-community langchain-core langchain-google-genai google-generativeai pypdf pdfplumber reportlab pandas numpy python-dotenv pydantic scikit-learn
   ```
+
+### `Error: Invalid value: File does not exist: app.py`
+This occurs when `streamlit run app.py` is executed from outside the directory where `app.py` resides (commonly happens after extracting a GitHub ZIP with a nested folder structure):
+1. Run `dir` to verify the folder contents.
+2. Navigate into the inner project folder where `app.py` is located:
+   ```powershell
+   cd ".\<project_folder_name>"
+   ```
+   > **💡 PowerShell Tip:** If the folder name starts with a hyphen/dash `-` (e.g. `.\-study-buddy-ai-main`), enclose the path in quotes: `cd ".\-study-buddy-ai-main"`. Otherwise, PowerShell interprets the leading `-` as a command flag.
+3. Launch Streamlit:
+   ```powershell
+   streamlit run app.py
+   ```
 
 ---
 
